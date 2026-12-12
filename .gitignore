@@ -1,0 +1,32 @@
+﻿node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+*.backup
+*.zip
+*.sqlite
+*.sqlite3
+*.db
+test-email.eml
+retention-test.sql
+
+# Old backups and obsolete test files
+*.error-backup
+wrangler.jsonc.bak
+signup-schema.sql
+test-email.eml
+retention-test.sql
+
+# Source code backups
+src/*backup*.js
+
+# Old source backups
+src/*backup*.js
+*.error-backup
+signup-schema.sql

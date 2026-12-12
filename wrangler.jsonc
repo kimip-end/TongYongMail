@@ -1,0 +1,31 @@
+{
+    "$schema":  "./node_modules/wrangler/config-schema.json",
+    "name":  "abzmh-email",
+    "main":  "src/index.js",
+    "compatibility_date":  "2026-12-12",
+    "preview_urls":  false,
+    "observability":  {
+                          "enabled":  true,
+                          "logs":  {
+                                       "enabled":  true
+                                   }
+                      },
+    "d1_databases":  [
+                         {
+                             "binding":  "DB",
+                             "database_name":  "abzmh-mailbox-db",
+                             "database_id":  "56ea0651-e555-43a1-9aab-25edac24b9b1"
+                         }
+                     ],
+    "triggers":  {
+                     "crons":  [
+                                   "*/15 * * * *"
+                               ]
+                 },
+    "routes":  [
+                   {
+                       "pattern":  "mail.abzmh.top",
+                       "custom_domain":  true
+                   }
+               ]
+}
