@@ -1,32 +1,35 @@
-﻿node_modules/
+# Dependencies and local Cloudflare state
+node_modules/
 .wrangler/
+
+# Local secrets and environment files
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
 .env
 .env.*
 !.env.example
-*.log
-*.bak
-*.backup
-*.zip
+
+# Per-machine / per-instance generated configuration
+config/instance.local.json
+wrangler.jsonc
+wrangler.generated.jsonc
+
+# Local databases, logs, archives, backups
 *.sqlite
 *.sqlite3
 *.db
-test-email.eml
-retention-test.sql
-
-# Old backups and obsolete test files
+*.log
+*.zip
+*.bak
+*.backup
 *.error-backup
-wrangler.jsonc.bak
-signup-schema.sql
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary test mail
 test-email.eml
-retention-test.sql
-
-# Source code backups
-src/*backup*.js
-
-# Old source backups
-src/*backup*.js
-*.error-backup
-signup-schema.sql

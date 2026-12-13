@@ -1,0 +1,7 @@
+TongYongMail V3.0.0 release bundle
+
+Includes the final Worker source deployed on 2026-12-13, project scripts, dependencies, migrations, README, deployment guide, instance registry, and GitHub syntax-check workflow.
+
+Excluded intentionally: .git history, config/instance.local.json, .dev.vars, generated wrangler.jsonc, .wrangler state, node_modules, local databases, and backups.
+
+This archive is a clean release working tree, not a replacement for the original Git repository history. Copy its contents into the existing repository clone, review the diff, commit, tag v3.0.0, and push without force.

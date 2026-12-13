@@ -1,14 +1,16 @@
 {
-  "name": "abzmh-email-project",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "name": "tongyongmail",
+  "version": "3.0.0",
+  "description": "可配置、可迁移的 Cloudflare 邮箱平台",
+  "main": "src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "check": "node --check src/index.js",
+    "dev": "wrangler dev --config wrangler.jsonc",
+    "deploy": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/deploy.ps1"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "module",
   "devDependencies": {
     "wrangler": "^4.173.1"

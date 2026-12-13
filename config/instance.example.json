@@ -1,0 +1,11 @@
+{
+  "workerName": "mail-example-com",
+  "siteHostname": "mail.example.com",
+  "mailDomain": "example.com",
+  "databaseName": "db-example-com",
+  "databaseId": "REPLACE_WITH_D1_DATABASE_ID",
+  "compatibilityDate": "2026-12-12",
+  "cron": "*/15 * * * *",
+  "observability": true,
+  "previewUrls": false
+}

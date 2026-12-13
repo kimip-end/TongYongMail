@@ -1,74 +1,22 @@
-# ABZMH Mail 实例登记表
+# TongYongMail instance registry
 
-> 默认策略：每个域名独立 Worker、独立 D1、独立管理员和独立邮件数据。
->
-> 只记录资源名称、域名、状态和非敏感标识。**禁止记录密码、ADMIN_KEY、API
-> Token、Secret 值或恢复代码。**
+Only record non-secret infrastructure identifiers here. Never record passwords, `ADMIN_KEY`, API tokens, secret values, or recovery codes.
 
-## 命名规则
+## Production: `mail.abzmh.top`
 
--   Worker：将网站主机名中的点号替换为连字符。
-    -   `mail.example.com` → `mail-example-com`
--   D1：使用 `db-` 加根域名中的点号替换为连字符。
-    -   `example.com` → `db-example-com`
--   如果同一根域名要部署多个完全独立的邮箱站点，需在 Worker 和 D1
-    名称中添加业务标识，确保唯一。
--   现有生产实例暂时保留历史名称，不为追求命名一致而冒险改名或迁移。
+- Status: V3.0.0 deployed; health and real inbound email acceptance passed.
+- Website: `https://mail.abzmh.top`
+- Email domain: `abzmh.top`
+- Worker: `abzmh-email`
+- D1 database: `abzmh-mailbox-db`
+- D1 database ID: `56ea0651-e555-43a1-9aab-25edac24b9b1`
+- Cron: `*/15 * * * *`
+- Deployed version: `1475c60b-59c4-4741-9bf2-0ac47ec8d692`
+- Deployment date: 2026-12-13
+- `/health`: passed (`success: true`, `database: true`, `worker: abzmh-email-v3`)
+- External inbound email: passed; message content displayed correctly.
+- Global 25-email over-limit stress test: intentionally not run.
 
-## 实例清单
+## New instance template
 
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------
-  状态       网站域名             邮件地址域名    Worker 名称          D1 名称              D1 ID                                    备注
-  ---------- -------------------- --------------- -------------------- -------------------- ---------------------------------------- ------------------------
-  生产运行   `mail.abzmh.top`     `abzmh.top`     `abzmh-email`        `abzmh-mailbox-db`   `56ea0651-e555-43a1-9aab-25edac24b9b1`   V3；历史资源名称保留
-
-  待部署     `mail.example.com`   `example.com`   `mail-example-com`   `db-example-com`     待创建                                   示例占位，不代表已创建
-
-  待部署     `mail.example.net`   `example.net`   `mail-example-net`   `db-example-net`     待创建                                   示例占位，不代表已创建
-  -----------------------------------------------------------------------------------------------------------------------------------------------------------
-
-## 每个实例的验收记录
-
-复制以下模板，为每个新实例新增一节：
-
-### 实例：`mail.你的域名`
-
--   状态：待部署 / 部署中 / 验收通过 / 暂停 / 已下线
--   网站域名：
--   邮件地址域名：
--   Worker 名称：
--   D1 名称：
--   D1 ID：
--   Git commit：
--   部署日期：
--   `/health` 检查：待验证 / 通过 / 失败
--   管理员初始化：待完成 / 已完成（不要记录密码）
--   邮件路由：待配置 / 已配置 / 已测试
--   邮件接收：待测试 / 通过 / 失败
--   附件与 `.eml`：待测试 / 通过 / 失败
--   48 小时清理：待验证 / 已验证
--   备注：
-
-## 部署前检查清单
-
--   [ ] 域名已添加到正确的 Cloudflare 账户/区域。
--   [ ] 已完成源码域名配置化改造，不能仍依赖硬编码的 `abzmh.top`。
--   [ ] 已创建独立 Worker。
--   [ ] 已创建独立 D1，且没有复用其他实例的数据库 ID。
--   [ ] 已初始化空库 schema。
--   [ ] 已设置该 Worker 专属 `ADMIN_KEY`。
--   [ ] 已设置源码实际要求的其他 secrets。
--   [ ] 已绑定 custom domain。
--   [ ] 已配置该域名的 Email Routing/MX。
--   [ ] 已完成健康检查和真实收信测试。
--   [ ] 已更新本登记表。
-
-## 共享模式记录（仅特殊情况）
-
-如果某些域名被明确批准共用同一套邮箱数据，在此记录：
-
-  网站域名   共用 Worker   共用 D1   批准原因   数据隔离测试
-  ---------- ------------- --------- ---------- --------------
-  暂无       ---           ---       ---        ---
-
-共享模式不是默认配置。未经明确设计和验收，不要将独立实例改成共享实例。
+For each new domain, create a dedicated Worker and D1, then record: site hostname, email domain, Worker name, D1 name/ID, Git commit, deployment date, health status, email routing status, and acceptance status. Do not include secret values.
