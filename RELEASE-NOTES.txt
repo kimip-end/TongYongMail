@@ -1,8 +1,8 @@
-TongYongMail V3.0.1 (release candidate)
-=========================================
+TongYongMail V3.0.1
+====================
 
-Preparation date: 2026-12-14
-Status: Not yet released or deployed.
+Release date: 2026-12-14
+Status: Source release; production deployment remains separate and has not been performed.
 
 Changes prepared since V3.0.0
 -----------------------------
@@ -18,7 +18,7 @@ Compatibility and operational behavior
 - This candidate does not add D1 database-capacity reclamation.
 - The repository remains without an open-source license until the project owner selects one.
 
-This candidate must pass review and validation before a V3.0.1 tag or deployment is created.
+The V3.0.1 source release does not deploy or modify the production Cloudflare Worker or D1 database. Deploy only after separately reviewing the target and explicitly authorizing the production deployment.
 
 
 TongYongMail V3.0.0
