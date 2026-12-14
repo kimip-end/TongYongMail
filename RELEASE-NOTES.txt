@@ -1,3 +1,26 @@
+TongYongMail V3.0.1 (release candidate)
+=========================================
+
+Preparation date: 2026-12-14
+Status: Not yet released or deployed.
+
+Changes prepared since V3.0.0
+-----------------------------
+- Stop writing recipient email addresses to Worker logs when a message is stored.
+- Pin GitHub Actions to reviewed commit SHAs, restrict workflow permissions, and add a job timeout.
+- Add repository guidance for reporting security issues and clarify the current license status.
+
+Compatibility and operational behavior
+---------------------------------------
+- No database schema or migration changes are included.
+- No Worker configuration, secrets, production resources, or D1 data are changed by this source update.
+- Existing 48-hour retention, global 25-message limit, and 10 MiB per-message limit remain unchanged.
+- This candidate does not add D1 database-capacity reclamation.
+- The repository remains without an open-source license until the project owner selects one.
+
+This candidate must pass review and validation before a V3.0.1 tag or deployment is created.
+
+
 TongYongMail V3.0.0
 =====================
 
