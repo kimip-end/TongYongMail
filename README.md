@@ -74,6 +74,10 @@ The deploy script blocks the production Worker/database names by default. Updati
 
 See [DEPLOY.md](DEPLOY.md) for the full procedure and safety checklist.
 
+## Reporting security issues
+
+Do not include real email addresses, message contents, credentials, API tokens, or other private data in public issues or pull requests. For suspected vulnerabilities, use GitHub's private vulnerability reporting feature in the repository Security tab when available. Rotate any credential that may have been exposed; deleting it from the current branch does not remove it from Git history.
+
 ## Repository safety
 
 Never commit `.dev.vars`, `.env`, `config/instance.local.json`, generated `wrangler.jsonc`, `.wrangler/`, `node_modules/`, local database files, backups, or credentials. The committed `config/instance.example.json` and `.dev.vars.example` contain placeholders only.
@@ -87,6 +91,10 @@ Never commit `.dev.vars`, `.env`, `config/instance.local.json`, generated `wrang
 - Independent 48-hour retention and global 25-email cap.
 - 15-minute scheduled cleanup.
 - Per-instance Cloudflare configuration generated from a local-only instance file.
+
+## License status
+
+This repository is public for inspection, but it currently has no open-source license (`UNLICENSED` in `package.json`). Public visibility alone does not grant permission to reuse, modify, or redistribute the code. A license will be added only after the project owner chooses one.
 
 ## Versioning
 

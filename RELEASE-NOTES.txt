@@ -1,7 +1,36 @@
-TongYongMail V3.0.0 release bundle
+TongYongMail V3.0.0
+=====================
 
-Includes the final Worker source deployed on 2026-12-13, project scripts, dependencies, migrations, README, deployment guide, instance registry, and GitHub syntax-check workflow.
+Release date: 2026-12-13
 
-Excluded intentionally: .git history, config/instance.local.json, .dev.vars, generated wrangler.jsonc, .wrangler state, node_modules, local databases, and backups.
+Overview
+--------
+A configurable email-receiving and mailbox-management service built on Cloudflare Workers and D1.
 
-This archive is a clean release working tree, not a replacement for the original Git repository history. Copy its contents into the existing repository clone, review the diff, commit, tag v3.0.0, and push without force.
+Included capabilities
+---------------------
+- Administrator bootstrap, login, and password management.
+- Mailbox creation and deletion.
+- Email browsing with headers, HTML/plain-text content, attachments, and raw .eml download.
+- MIME parsing and raw message storage in D1.
+- Independent 48-hour age retention and a global 25-message retention limit.
+- Scheduled cleanup every 15 minutes.
+- Per-instance configuration generated from local-only settings.
+
+Operational limits and notes
+----------------------------
+- Maximum individual email size: 10 MiB.
+- The 25-message limit applies globally across all mailboxes, not per mailbox.
+- This release does not inspect D1 database size or implement database-capacity reclamation.
+- HTML email is sandboxed; remote images require user action.
+- Production deployment requires explicit target acknowledgement in the deployment script.
+
+Security and configuration
+--------------------------
+Do not commit .dev.vars, .env, config/instance.local.json, generated wrangler.jsonc, local databases, backups, or credentials. Example configuration files contain placeholders only.
+
+Archive contents intentionally exclude .git history, local instance configuration, secrets, generated Wrangler configuration, .wrangler state, node_modules, local databases, and backups.
+
+License
+-------
+No open-source license is included in V3.0.0. The repository is public for inspection; do not assume that public availability grants reuse, modification, or redistribution rights.
