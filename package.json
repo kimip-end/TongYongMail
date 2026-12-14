@@ -1,6 +1,6 @@
 {
   "name": "tongyongmail",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "可配置、可迁移的 Cloudflare 邮箱平台",
   "main": "src/index.js",
   "scripts": {
