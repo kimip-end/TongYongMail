@@ -92,6 +92,10 @@ Never commit `.dev.vars`, `.env`, `config/instance.local.json`, generated `wrang
 - 15-minute scheduled cleanup.
 - Per-instance Cloudflare configuration generated from a local-only instance file.
 
+## License status
+
+This repository is public for inspection, but it currently has no open-source license (`UNLICENSED` in `package.json`). Public visibility alone does not grant permission to reuse, modify, or redistribute the code. A license will be added only after the project owner chooses one.
+
 ## Versioning
 
 This repository release is `v3.0.0`. Keep the repository history; do not force-push or replace the repository history when publishing this release.
