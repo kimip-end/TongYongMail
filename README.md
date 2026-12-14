@@ -98,4 +98,4 @@ This repository is public for inspection, but it currently has no open-source li
 
 ## Versioning
 
-This repository release is `v3.0.0`. Keep the repository history; do not force-push or replace the repository history when publishing this release.
+The latest published release remains `v3.0.0`. The source metadata is being prepared for `v3.0.1`; this is a release candidate only until it is reviewed, tagged, and deliberately deployed. Keep the repository history; do not force-push or replace the repository history when publishing a release.
