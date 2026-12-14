@@ -530,7 +530,7 @@ export default {
       message.setReject("Mailbox storage is busy; please retry later.");
       return;
     }
-    console.log("Full MIME email stored in D1:", recipient, "raw bytes:", raw.byteLength, "attachments:", attachmentCount);
+    console.log("Full MIME email stored in D1:", "raw bytes:", raw.byteLength, "attachments:", attachmentCount);
   },
 
   async scheduled(controller, env) {
