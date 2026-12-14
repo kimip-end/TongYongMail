@@ -1,6 +1,6 @@
 # TongYongMail V3
 
-**Release:** `v3.0.0`
+**Latest source release:** `v3.0.1`
 **Production:** `https://mail.abzmh.top`
 **Worker:** `abzmh-email`
 **Email domain:** `abzmh.top`
@@ -98,4 +98,4 @@ This repository is public for inspection, but it currently has no open-source li
 
 ## Versioning
 
-The latest published release remains `v3.0.0`. The source metadata is being prepared for `v3.0.1`; this is a release candidate only until it is reviewed, tagged, and deliberately deployed. Keep the repository history; do not force-push or replace the repository history when publishing a release.
+The latest source release is `v3.0.1`. The production deployment remains `v3.0.0` until a separate, explicitly approved Cloudflare deployment is completed. Keep the repository history; do not force-push or replace the repository history when publishing a release.
