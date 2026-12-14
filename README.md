@@ -74,6 +74,10 @@ The deploy script blocks the production Worker/database names by default. Updati
 
 See [DEPLOY.md](DEPLOY.md) for the full procedure and safety checklist.
 
+## Reporting security issues
+
+Do not include real email addresses, message contents, credentials, API tokens, or other private data in public issues or pull requests. For suspected vulnerabilities, use GitHub's private vulnerability reporting feature in the repository Security tab when available. Rotate any credential that may have been exposed; deleting it from the current branch does not remove it from Git history.
+
 ## Repository safety
 
 Never commit `.dev.vars`, `.env`, `config/instance.local.json`, generated `wrangler.jsonc`, `.wrangler/`, `node_modules/`, local database files, backups, or credentials. The committed `config/instance.example.json` and `.dev.vars.example` contain placeholders only.
